@@ -1,5 +1,5 @@
 % Statistics for AnthonyMichaelTDM/arcob-leftwm-scripts
-% Generated for [AnthonyMichaelTDM/arcob-leftwm-scripts](https://github.com/AnthonyMichaelTDM/arcob-leftwm-scripts) with [jgehrcke/github-repo-stats](https://github.com/jgehrcke/github-repo-stats) at 2026-11-30 04:08 UTC.
+% Generated for [AnthonyMichaelTDM/arcob-leftwm-scripts](https://github.com/AnthonyMichaelTDM/arcob-leftwm-scripts) with [jgehrcke/github-repo-stats](https://github.com/jgehrcke/github-repo-stats) at 2026-12-01 11:41 UTC.
 
 
 ## Views
@@ -78,7 +78,7 @@ Top 15 referrers: 01: `github.com`
 
 <div id="chart_paths_top_n_alltime" class="full-width-chart"></div>
 
-Top 15 paths: 01: `/`, 02: `/blob/master/scripts/000-configs`, 03: `/tree/master/scripts`, 04: `/blob/master/scripts/160-laptop`, 05: `/blob/master/scripts/120-web-browsing`, 06: `/blob/master/scripts/110-development-software`, 07: `/blob/master/setup-git-v5.sh`, 08: `/blob/master/scripts/180-vim-plugins`, 09: `/commits`, 10: `/graphs/traffic`, 11: `/edit/master/scripts/190-other-school-and-fun`, 12: `/edit/master/scripts/110-development-software`, 13: `/blob/master/scripts/125-social-media`, 14: `/search`, 15: `/pulse`
+Top 15 paths: 01: `/`, 02: `/blob/master/scripts/000-configs`, 03: `/tree/master/scripts`, 04: `/blob/master/scripts/160-laptop`, 05: `/blob/master/scripts/120-web-browsing`, 06: `/blob/master/scripts/110-development-software`, 07: `/blob/master/setup-git-v5.sh`, 08: `/commit/7cbdd6c558942029a02836c5a912b0eb95cf87a8`, 09: `/commits`, 10: `/edit/master/scripts/000-configs`, 11: `/graphs/traffic`, 12: `/blob/master/scripts/180-vim-plugins`, 13: `/blob/master/scripts/130-media-editing`, 14: `/blob/master/git-v1.sh`, 15: `/blob/master/scripts/125-social-media`
 
 
 <script type="text/javascript">
